@@ -1,0 +1,2 @@
+# **Welcome to the Efarm **
+Efarm uses sqlite to store data for farmers products  and buyers to a given market places. Whereby farmers are able to post their product and then the buys are able to see the available farm produce and then contact the farmer. The markets are classfied depending the counties they are in . The Efarm also contain a Map showing the Market and the number of farmers available in that market.
